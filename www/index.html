@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <script src="jquery-1.11.3.js"></script>
+    <script type=text/javascript src='message.js' ></script>
+  </head>
+  <body>
+    <input type='text' placeholder='Enter nickname' id='nickName' onkeypress ='return handleKeyPress(event)'>
+    <form>
+    <select id="mySelect">
+      <option id = 'head'>Head</option>
+      <option id = 'body'>Body</option>
+      <option id = 'arms'>Arms</option>
+      <option id = 'legs'>Legs</option>
+    </select>
+    </form>
+    <input type='button' onclick='join()' value='join' />
+  </body>
+</html>
